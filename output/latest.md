@@ -1,18 +1,24 @@
-# Résumés – 2026-12-21
+# Résumés – 2026-12-22
 
 
-## [Les Canadiens mitigés par les conseils pour faire face aux cyberattaques - Le Devoir](https://www.ledevoir.com/economie/techno/1033925/canadiens-mitiges-conseils-faire-face-cyberattaques)  
-*Source : ledevoir.com | Publication : 2026-12-21*
+## [GPT-6.2 Cyber : l'IA d'OpenAI patche des firmwares sans avoir le code source - IT-Connect](https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/)  
+*Source : it-connect.fr | Publication : 2026-12-22*
 
-- Les récentes menaces en matière de cybersécurité et les conseils du gouvernement fédéral invitant à prendre des précautions, comme garder un peu d’argent liquide sur soi ou imprimer les coordonnées des personnes à contacter en cas d’urgence, ont suscité des réactions mitigées chez certains Canadiens, tandis que d’autres suivent peu à peu les recommandations d’Ottawa.
-- Callahan O’Quin, de Halifax, en Nouvelle-Écosse, n’a toujours pas retiré d’argent liquide depuis l’avertissement du gouvernement. «.
-- Je pense qu’il est encore trop tôt.
-- Je ne néglige en aucun cas cet avis, mais je ne ressens pas l’urgence de le faire tout de suite.
+- GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source Le firmware d'un routeur, pas de code source, et une IA qui écrit quand même le correctif, puis vérifie sur l'appareil que l'attaque ne fonctionne plus.
+- C'est l'un des résultats mis en avant par OpenAI pour présenter GPT-6.2 Cyber, son nouveau modèle IA dédié à la cybersécurité.
+- Évoqué début décembre lors d'AWS re:Invent, GPT-6.2 Cyber est désormais disponible depuis ce lundi 21 décembre 2026, un mois et demi après GPT-6 Cyber.
+- Il s'agit d'une variante de GPT-6.2 Astra, spécialisée en cybersécurité.
 
-## [SIPEN 2026 : l'UEMOA prépare une stratégie de <b>cybersécurité</b> - Socialnetlink](https://www.socialnetlink.org/2026/12/21/sipen-2026-uemoa-strategie-cybersecurite-competences/)  
-*Source : socialnetlink.org | Publication : 2026-12-21*
+## [Fnac Darty, Ikea, E. Leclerc : une série de cyberattaques &quot;historique&quot; et ... - Radio France](https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/fnac-darty-ikea-e-leclerc-une-serie-de-cyberattaques-historique-et-spectaculaire-note-l-expert-vincent-trely-1458350)  
+*Source : radiofrance.fr | Publication : 2026-12-22*
 
-- 🇬🇧 English | 🇫🇷 Français La Commission de l’Union économique et monétaire ouest-africaine (UEMOA) engagera en 2027 la rédaction d’une stratégie régionale de cybersécurité, a annoncé son commissaire Paul Koffi Koffi, samedi 19 décembre 2026 à Dakar.
-- Il intervenait au panel du SIPEN consacré aux compétences et au capital humain, où les experts ont décrit un marché qui manque moins de candidats que de profils opérationnels.
-- L’essentiel L’annonce : après une stratégie sur l’IA, dont l’appel d’offres est lancé, la Commission de l’UEMOA engagera en 2027 une stratégie de cybersécurité.
-- - Le constat : Mamadou Thiam (CKZ Consulting) dit avoir reçu 5 000 CV pour des stages d’analyste, mais forme ses ingénieurs débutants pendant six mois à un an.
+- Fnac Darty, Ikea, E. Leclerc : une série de cyberattaques "historique" et "spectaculaire", note l'expert Vincent Trély En quelques jours, E. Leclerc, Ikea, Fnac Darty et même la Commission de la carte de presse ont été victimes de vols de données.
+- Selon l'expert en cybersécurité Vincent Trély, les cyberattaques se multiplient de manière "historique" et "spectaculaire" depuis juin 2026.
+- Publié le Les cyberattaques se multiplient et elles touchent tous les domaines, des hôpitaux aux frigos connectés des supermarchés.
+- La Banque centrale européenne (BCE) conseille, lundi 21 décembre, de conserver de l'argent liquide chez soi face à la multiplication des cyberattaques visant les banques européennes.
+
+## [Conférence: La poursuite des cybercriminels au quotidien - Ville de Morges](https://www.morges.ch/agenda/conference-la-poursuite-des-cybercriminels-au-quotidien-214618)  
+*Source : morges.ch | Publication : 2026-12-22*
+
+- Comment s'organise la police pour faire face à la cybercriminalité ?.
+- Tel est le sujet d'une conférence qui a lieu le 29 janvier, de 14h30 à 16h,.
