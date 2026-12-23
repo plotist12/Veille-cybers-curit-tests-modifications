@@ -1,24 +1,24 @@
-# Résumés – 2026-12-22
+# Résumés – 2026-12-23
 
 
-## [GPT-6.2 Cyber : l'IA d'OpenAI patche des firmwares sans avoir le code source - IT-Connect](https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/)  
-*Source : it-connect.fr | Publication : 2026-12-22*
+## [Cyberincident chez Xacte: des médecins craignent pour les données de leurs patients](https://www.tvanouvelles.ca/2026/12/22/cyberincident-chez-xacte-des-medecins-craignent-pour-les-donnees-de-leurs-patients)  
+*Source : tvanouvelles.ca | Publication : 2026-12-23*
 
-- GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source Le firmware d'un routeur, pas de code source, et une IA qui écrit quand même le correctif, puis vérifie sur l'appareil que l'attaque ne fonctionne plus.
-- C'est l'un des résultats mis en avant par OpenAI pour présenter GPT-6.2 Cyber, son nouveau modèle IA dédié à la cybersécurité.
-- Évoqué début décembre lors d'AWS re:Invent, GPT-6.2 Cyber est désormais disponible depuis ce lundi 21 décembre 2026, un mois et demi après GPT-6 Cyber.
-- Il s'agit d'une variante de GPT-6.2 Astra, spécialisée en cybersécurité.
+- Depuis une semaine, la plateforme Xacte est paralysée par un incident de cybersécurité , une situation qui inquiète des médecins.
+- • À lire aussi.
 
-## [Fnac Darty, Ikea, E. Leclerc : une série de cyberattaques &quot;historique&quot; et ... - Radio France](https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/fnac-darty-ikea-e-leclerc-une-serie-de-cyberattaques-historique-et-spectaculaire-note-l-expert-vincent-trely-1458350)  
-*Source : radiofrance.fr | Publication : 2026-12-22*
+## [La Société canadienne du sang fait face à une faille de <b>cybersécurité</b> | L'actualité](https://lactualite.com/actualites/la-societe-canadienne-du-sang-fait-face-a-une-faille-de-cybersecurite/)  
+*Source : lactualite.com | Publication : 2026-12-23*
 
-- Fnac Darty, Ikea, E. Leclerc : une série de cyberattaques "historique" et "spectaculaire", note l'expert Vincent Trély En quelques jours, E. Leclerc, Ikea, Fnac Darty et même la Commission de la carte de presse ont été victimes de vols de données.
-- Selon l'expert en cybersécurité Vincent Trély, les cyberattaques se multiplient de manière "historique" et "spectaculaire" depuis juin 2026.
-- Publié le Les cyberattaques se multiplient et elles touchent tous les domaines, des hôpitaux aux frigos connectés des supermarchés.
-- La Banque centrale européenne (BCE) conseille, lundi 21 décembre, de conserver de l'argent liquide chez soi face à la multiplication des cyberattaques visant les banques européennes.
+- TORONTO — La Société canadienne du sang indique qu’elle fait face à une faille de cybersécurité, mais que ses centres de don restent ouverts.
+- Les services en ligne de l’organisme sont «temporairement indisponibles» depuis mardi après-midi.
+- Un message publié sur son site web souligne qu’elle a «pris des mesures» pour maîtriser ce problème de cybersécurité.
+- Le message précise que la Société canadienne du sang a identifié lundi des problèmes techniques liés à un accès non autorisé à son réseau.
 
-## [Conférence: La poursuite des cybercriminels au quotidien - Ville de Morges](https://www.morges.ch/agenda/conference-la-poursuite-des-cybercriminels-au-quotidien-214618)  
-*Source : morges.ch | Publication : 2026-12-22*
+## [Cyberattaques : l'hygiène numérique, grande cause nationale - l'Opinion](https://www.lopinion.fr/economie/cyberattaques-lhygiene-numerique-grande-cause-nationale)  
+*Source : lopinion.fr | Publication : 2026-12-23*
 
-- Comment s'organise la police pour faire face à la cybercriminalité ?.
-- Tel est le sujet d'une conférence qui a lieu le 29 janvier, de 14h30 à 16h,.
+- Cyberattaques : l’hygiène numérique, grande cause nationale Il y a six ans, la planète découvrait, sidérée, qu’elle pouvait être mise à l’arrêt en quelques semaines par le Covid.
+- Vivons-nous, en pire, les prémices d’une pandémie numérique ?.
+- De l’infiniment grand (Leclerc, Fnac, Ikea, Eurostar, banques, administrations, hôpitaux…) à l’infiniment petit (les particuliers), la liste des victimes de cyberattaques enfle à une vitesse vertigineuse.
+- En France, à l’étranger, le phénomène est général.
