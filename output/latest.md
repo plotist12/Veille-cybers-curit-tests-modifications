@@ -1,10 +1,10 @@
-# Résumés – 2026-12-30
+# Résumés – 2026-12-31
 
 
-## [Société canadienne du sang : « appel urgent » aux dons après une faille de <b>cybersécurité</b>](https://ici.radio-canada.ca/article/info/2310249/don-sang-cybersecurite-societe-canadienne)  
-*Source : ici.radio-canada.ca | Publication : 2026-12-30*
+## [Cyberattaque : les sites de l'Assemblée nationale et des élections législatives toujours inaccessibles](https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html)  
+*Source : lemonde.fr | Publication : 2026-12-31*
 
-- Société canadienne du sang : « appel urgent » aux dons après une faille de cybersécurité Nick Cotton a répondu à l'appel de la Société canadienne du sang en venant faire un don mardi.
-- Photo : Radio-Canada / Bienvenu Senga Aux prises avec une faille de cybersécurité qui rend impossible la prise de rendez-vous en ligne, la Société canadienne du sang déploie de nouvelles stratégies afin d'encourager les citoyens à faire des dons de sang en ce temps des Fêtes, « une période où la collecte est déjà plus compliquée » que d'habitude.
-- Les vacances ainsi que la saison des virus respiratoires contribuent généralement à une baisse des dons de sang aux divers centres de la SCS pendant les fêtes de fin d'année, explique le directeur du recrutement de l'organisme, Ryan Adams.
-- À lire aussi : Cette année toutefois, à la suite d'une faille de cybersécurité découverte le 21 décembre dernier, la SCS a bloqué l'accès à certains de ses systèmes, dont ceux qui permettent aux donneurs de sang de prendre des rendez-vous en ligne.
+- JavaScript is disabled in your browser.
+- Please enable JavaScript to proceed.
+- A required part of this site couldn’t load.
+- This may be due to a browser extension, network issues, or browser settings.
